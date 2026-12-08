@@ -6,8 +6,9 @@
   <title>Launceston Time and Date — OBS Browser Source</title>
   <style>
     :root {
-      /* Adjust this value to change the clock size. */
-      --font-size: 48px;
+      /* Sized for a 1920×1080 browser source to match the reference frame:
+         about 33px type, 22px from the left, 8px from the top. */
+      --font-size: calc(33 / 1080 * 100vh);
       --text-fill: #ffffff;
       --text-outline: #000000;
       --outline-width: 2px;
@@ -24,7 +25,7 @@
 
     body {
       display: flex;
-      align-items: center;
+      align-items: flex-start;
       justify-content: flex-start;
       font-family: Calibri, Arial, sans-serif;
     }
@@ -49,7 +50,9 @@
         -2px  2px 0 var(--text-outline),
          0    2px 0 var(--text-outline),
          2px  2px 0 var(--text-outline);
-      padding: 4px;
+      padding: 0;
+      margin-left: calc(22 / 1920 * 100vw);
+      margin-top: calc(8 / 1080 * 100vh);
     }
   </style>
 </head>
